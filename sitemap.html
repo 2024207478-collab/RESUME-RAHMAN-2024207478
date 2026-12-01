@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<!--
+  PAGE: Site Map   (file name: sitemap.html)
+  What this page is for: list of all pages, search box and picture map.
+  How to read this file: every big part has a short comment above it that says, in simple words, what that part does.
+  The colours and layout are in css/style.css. The parts that move or react are in js/script.js.
+-->
+
+<html lang="en">
+
+  <!-- THE HIDDEN PART: information for the browser such as page name, fonts and the style file. Visitors do not see this part directly -->
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Abdul Rahman bin Mohd Yusuf">
+
+    <!-- PAGE NAME: the words shown on the browser tab. Every page has its own name -->
+
+    <title>Site Map | Abdul Rahman bin Mohd Yusuf | Creative Desk &amp; Clipboard</title>
+
+    <!-- FONTS: gets the nice writing styles from Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Poppins:wght@400;600&family=Silkscreen:wght@700&display=swap" rel="stylesheet">
+
+    <!-- STYLE FILE: connects this page to css/style.css, which decides the colours, fonts and layout -->
+
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <!-- THE VISIBLE PART: everything people see on the screen -->
+
+  <body>
+
+    <!-- SKIP LINK: hidden link for people who use a keyboard or screen reader. It jumps straight to the main content -->
+
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- THE CLIPBOARD: the brown wooden board that holds the whole page -->
+
+    <div class="board">
+
+      <!-- THE CLIP: the silver clip at the top of the board (decoration only) -->
+
+      <span class="clip" aria-hidden="true"></span>
+
+      <!-- TOP PART: the menu to go to other pages, a clock, and buttons to make the writing bigger or smaller -->
+
+      <header>
+
+        <!-- MENU: one button for each page. The highlighted button is the page you are on now -->
+
+        <nav aria-label="Main navigation">
+          <a class="tab t0" href="index.html">Home</a>
+          <a class="tab t1" href="biodata.html">Biodata</a>
+          <a class="tab t2" href="education.html">Education</a>
+          <a class="tab t3" href="experience.html">Experience</a>
+          <a class="tab t7" href="skills.html">Skills &amp; Hobbies</a>
+          <a class="tab t4" href="family.html">Family</a>
+          <a class="tab t5" href="gallery.html">Gallery</a>
+          <a class="tab t6 on" href="sitemap.html">Site Map</a>
+        </nav>
+
+        <!-- CLOCK AND TEXT SIZE: A- makes the writing smaller and A+ makes it bigger -->
+
+        <div class="tools">
+          <span id="clock" aria-live="off"></span>
+          <button type="button" id="smaller" title="Smaller text">A-</button>
+          <button type="button" id="bigger" title="Larger text">A+</button>
+          <button type="button" id="textonly" title="Plain version of the page without pictures, colours and movement" aria-pressed="false">Text only</button>
+        </div>
+      </header>
+
+      <!-- MOVING TEXT: a welcome message that slides across the page. Point at it to pause it. In text-only mode it stands still -->
+
+      <div class="ticker" role="region" aria-label="Welcome message">
+        <p class="ticker-track">
+          <span>&#9733; Welcome to my personal website &#9733; Abdul Rahman bin Mohd Yusuf &#9733; Diploma in Information Management, UiTM Segamat &#9733; Click the desk, the notes and the dropdowns to explore</span>
+          <span aria-hidden="true">&#9733; Welcome to my personal website &#9733; Abdul Rahman bin Mohd Yusuf &#9733; Diploma in Information Management, UiTM Segamat &#9733; Click the desk, the notes and the dropdowns to explore</span>
+        </p>
+      </div>
+
+      <!-- MAIN PART: the information that belongs only to this page -->
+
+      <main id="main" class="paper">
+
+        <!-- TITLE AND TIPS: the big heading on the left and a taped paper note with quick tips on the right -->
+
+        <div class="sm-head">
+
+          <!-- PAGE TITLE: the big heading at the top of this page -->
+
+          <h1 id="top" class="pixel">Site Map</h1>
+
+          <!-- TIPS NOTE: a paper note held by a piece of tape. It tells visitors how to use this website -->
+
+          <aside class="tape-note">
+            <p>&#10022; Explore the desk and click any object</p>
+            <p>&#10022; Use the search to find a page</p>
+            <p>&#10022; Try the Text only button for a plain page</p>
+          </aside>
+        </div>
+
+        <!-- TWO COLUMNS: search and quick list on the left, the picture map on the right. On a phone they sit one under the other -->
+
+        <div class="sm-grid">
+
+          <!-- LEFT COLUMN: search box and the list of pages -->
+
+          <div class="sm-left">
+
+            <!-- SEARCH BOX: type a word (or press the Search button) and the list below shows only the matching pages. It also knows hidden keywords, so typing "photos" finds Gallery -->
+
+            <div class="search-pill">
+              <label for="q" class="sr-only">Search this site</label>
+              <input type="search" id="q" placeholder="Search... e.g. family, school, photos">
+              <button type="button" id="qbtn">Search</button>
+            </div>
+            <p id="noresult" class="note" hidden>No page found. Try another word.</p>
+
+            <!-- SECTION: a short list of every page. The coloured dot is the same colour as that page's menu button -->
+
+            <h2>Quick navigation</h2>
+
+            <ul id="links" class="quick">
+              <li data-keys="welcome desk map home start"><span class="dot t0"></span><a href="index.html">Home</a><span class="desc">welcome and desk map</span></li>
+              <li data-keys="details profile name cgpa personal"><span class="dot t1"></span><a href="biodata.html">Biodata</a><span class="desc">my details</span></li>
+              <li data-keys="school spm diploma results uitm study"><span class="dot t2"></span><a href="education.html">Education</a><span class="desc">schools and diploma</span></li>
+              <li data-keys="internship mbk work job delivery foodpanda grab shopee"><span class="dot t3"></span><a href="experience.html">Experience</a><span class="desc">internship and food delivery work</span></li>
+              <li data-keys="skills hobbies games ai music travel anime"><span class="dot t7"></span><a href="skills.html">Skills &amp; Hobbies</a><span class="desc">what I can do and what I enjoy</span></li>
+              <li data-keys="mother sisters parents siblings"><span class="dot t4"></span><a href="family.html">Family</a><span class="desc">my mother and sisters</span></li>
+              <li data-keys="photos pictures video songs spotify music"><span class="dot t5"></span><a href="gallery.html">Gallery</a><span class="desc">photos, video and songs</span></li>
+            </ul>
+          </div>
+
+          <!-- RIGHT COLUMN: the desk picture. Each object is a clickable area -->
+
+          <div class="sm-right">
+            <h2>Visual site map</h2>
+            <p>Click an object on the desk to open that page. Point at an object to see its name.</p>
+
+            <!-- VISUAL SITE MAP: a picture of my desk. Each object on it is a clickable area -->
+
+            <img src="images/desk-map.svg" alt="Visual site map: a desk with a clipboard, notebook, delivery bag, photo frame, camera and laptop. Each object opens a page." usemap="#sitemapmap" width="600" height="300" class="map">
+
+            <!-- CLICKABLE AREAS: each area line marks which part of the picture opens which page. The title is the little name that shows when you point at it -->
+
+            <map name="sitemapmap">
+              <area shape="rect" coords="30,40,190,260" href="biodata.html" alt="Clipboard: Biodata" title="Biodata: my personal details">
+              <area shape="rect" coords="210,150,330,270" href="education.html" alt="Notebook: Education" title="Education: my schools and results">
+              <area shape="circle" coords="395,215,55" href="experience.html" alt="Delivery bag: Experience" title="Experience: my internship and work">
+              <area shape="rect" coords="350,30,470,110" href="family.html" alt="Photo frame: Family" title="Family: my mother and sisters">
+              <area shape="rect" coords="490,58,590,136" href="gallery.html" alt="Camera: Gallery" title="Gallery: photos, video and songs">
+              <area shape="rect" coords="470,166,590,268" href="skills.html" alt="Laptop: Skills and Hobbies" title="Skills &amp; Hobbies: what I can do and enjoy">
+            </map>
+          </div>
+        </div>
+
+        <!-- SECTION: who made this website and how to contact me -->
+
+        <h2>About the author</h2>
+
+        <!-- AUTHOR CARD: my small round photo, my name, my course, my email and a tip about the accessibility buttons -->
+
+        <div class="author">
+          <img data-ph="portrait" src="images/portrait.jpg" alt="Portrait of Abdul Rahman bin Mohd Yusuf" width="96" height="96">
+          <div>
+            <p><strong>Abdul Rahman bin Mohd Yusuf</strong></p>
+            <p>Diploma in Information Management, UiTM Segamat (current CGPA 3.52)</p>
+            <p><a class="chip" href="mailto:2024207478@student.uitm.edu.my">2024207478@student.uitm.edu.my</a></p>
+            <p class="note">&#128161; Tip: use <strong>A-</strong> and <strong>A+</strong> at the top to change the text size. Press <strong>Text only</strong> for a plain version without pictures. All pictures have text descriptions.</p>
+          </div>
+        </div>
+      </main>
+
+      <!-- BACK AND NEXT BUTTONS: press to go to the page before or after this one -->
+
+      <div class="pager">
+        <a class="btn back" href="gallery.html">&larr; Gallery</a>
+        <a class="btn next" href="index.html">Back to Home &#8635;</a>
+      </div>
+      <!-- BOTTOM PART: shows who owns this website, my social media links and the dates -->
+
+      <footer>
+
+        <!-- OWNERSHIP STATEMENT: says this website is my own work (every page needs this) -->
+
+        <p>&copy; 2026 <strong>Abdul Rahman bin Mohd Yusuf</strong> &ndash; Diploma in <abbr title="Information Management">Information Management</abbr>, <abbr title="Universiti Teknologi MARA">UiTM</abbr> Segamat. This website is my own individual project for IMD318 and I am responsible for its content.</p>
+
+        <!-- SOCIAL MEDIA: press the Instagram or TikTok logo to open my account (my usernames are inside the two links below) -->
+
+        <p class="social">
+          <span>Follow me:</span>
+          <a href="https://www.instagram.com/manftx_" target="_blank" rel="noopener" aria-label="My Instagram"><img src="images/instagram.png" data-fallback="images/instagram.svg" alt="Instagram logo" width="36" height="36"></a>
+          <a href="https://www.tiktok.com/@manftx" target="_blank" rel="noopener" aria-label="My TikTok"><img src="images/tiktok.png" data-fallback="images/tiktok.svg" alt="TikTok logo" width="36" height="36"></a>
+        </p>
+
+        <!-- DATES: when this page was made and when it was last changed -->
+
+        <p>Created: 11 November 2026 &nbsp;|&nbsp; Last updated: 1 December 2026</p>
+      </footer>
+    </div>
+
+    <!-- SMALL PROGRAM: makes the clock, text size buttons, search and clicking photos work (js/script.js) -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+
